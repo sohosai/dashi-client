@@ -35,7 +35,7 @@
     "chroma-js": "^3.1.2",
     "dayjs": "^1.11.13",
     "exceljs": "^4.4.0",
-    "filepond": "^4.32.7",
+    "filepond": "^5.0.0",
     "filepond-plugin-image-exif-orientation": "^1.0.11",
     "filepond-plugin-image-preview": "^4.6.12",
     "html2canvas": "^1.4.1",
